@@ -1,4 +1,4 @@
-namespace core;
+namespace ffi_variadic_core;
 
 import std;
 

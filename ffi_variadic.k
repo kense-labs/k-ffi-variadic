@@ -1,7 +1,7 @@
 namespace ffi_variadic;
 
 import std;
-import .internal.core;
+import .internal.ffi_variadic_core;
 
 struct VariadicCall {
     ok:             bool = false,
@@ -23,7 +23,7 @@ fn call_variadic(fixed_count: i64, arg_types: const i64[:]) -> VariadicCall {
     }
     var bytes: i64 = 0;
     for i in 0..arg_types.len {
-        let b = core::promoted_bytes(arg_types[i]);
+        let b = ffi_variadic_core::promoted_bytes(arg_types[i]);
         if b < 0 {
             return VariadicCall { ok: false, rc: 2, .. };
         }
