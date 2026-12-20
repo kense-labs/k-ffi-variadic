@@ -1,6 +1,6 @@
 # k-ffi-variadic
 
-K1028 · 变参调用适配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1028 · 变参调用适配 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 C 变参调用适配器，按 C 默认参数提升规则（i8/i16->i32, f32->f64）校验固定参数数、总参数上限与类型提升槽位。
 
@@ -11,7 +11,7 @@ C 变参调用适配器，按 C 默认参数提升规则（i8/i16->i32, f32->f64
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ffi_variadic;`：
 
 ```sh
-k add kense-labs/k-ffi-variadic --version "^0.1.0"
+k add kense-labs/k-ffi-variadic --version "^0.1.1"
 k lock
 k audit
 ```
