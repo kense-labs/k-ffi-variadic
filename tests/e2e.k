@@ -12,5 +12,6 @@ fn main() {
 
     let bad_t = [4, 9];
     assert(!ffi_variadic::call_variadic(1, bad_t[..]).ok);
+    assert(ffi_variadic::variadic_diagnostic(99) == "unsupported variadic argument type code");
     print("E2E OK");
 }
