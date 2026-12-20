@@ -1,0 +1,8 @@
+{
+  "scope": "C 变参调用适配器，按 C 默认参数提升规则（i8/i16->i32, f32->f64）校验固定参数数、总参数上限与类型提升槽位。",
+  "domain": "固定参数数、可变参数类型码 0..5 与上限校验共 48 组变参打包校验。",
+  "mutant": [
+    "    if fixed_count < 1 || arg_types.len < fixed_count || arg_types.len > 8 {",
+    "    if fixed_count < 0 || arg_types.len < fixed_count || arg_types.len > 8 {"
+  ]
+}
