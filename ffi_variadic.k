@@ -11,13 +11,13 @@ struct VariadicCall {
     promoted_bytes: i64  = 0,
 }
 
-fn variadic_diagnostic(rc: i64) -> const u8[:] {
+inline fn variadic_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid fixed arity or argument count"; }
     return "unsupported variadic argument type code";
 }
 
-fn call_variadic(fixed_count: i64, arg_types: const i64[:]) -> VariadicCall {
+inline fn call_variadic(fixed_count: i64, arg_types: const i64[:]) -> VariadicCall {
     if fixed_count < 1 || arg_types.len < fixed_count || arg_types.len > 8 {
         return VariadicCall { ok: false, rc: 1, .. };
     }
